@@ -17,7 +17,7 @@ A **MERN** stack application with **Socket.IO** for **realtime communication** a
 - [⚡ Features](#-features)
 - [🚀 Live Demo](#-live-demo)
 - [🔧 Installation & Setup](#-installation--setup)
-- [📸 Screenshots](#-screenshots)
+
 
 ## ⚡ Features
 
@@ -60,8 +60,3 @@ npm run build
 npm start
 ```
 
-## 📸 Screenshots
-
-![Screenshot 2024-04-18 091658](https://github.com/Shashank-TS/project-assets-snapshots/blob/main/fullstack-chat-app/Screenshot%202025-09-28%20173253.png)
-![Screenshot 2024-04-18 091720](https://github.com/Shashank-TS/project-assets-snapshots/blob/main/fullstack-chat-app/Screenshot%202025-09-28%20173903.png)
-![Screenshot 2024-04-18 091720](https://github.com/Shashank-TS/project-assets-snapshots/blob/main/fullstack-chat-app/Screenshot%202025-09-28%20173823.png)
